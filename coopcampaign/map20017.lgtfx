@@ -1,0 +1,850 @@
+[common]
+LightsCount = 106
+
+[light0]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 20615
+SubtileX = [136, 193]
+SubtileY = [366, 169]
+SubtileZ = [2, 192]
+
+[light1]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 20616
+SubtileX = [139, 193]
+SubtileY = [366, 169]
+SubtileZ = [2, 192]
+
+[light2]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 20617
+SubtileX = [142, 193]
+SubtileY = [366, 169]
+SubtileZ = [2, 192]
+
+[light3]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21635
+SubtileX = [136, 0]
+SubtileY = [380, 0]
+SubtileZ = [2, 64]
+
+[light4]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21636
+SubtileX = [139, 0]
+SubtileY = [380, 0]
+SubtileZ = [2, 64]
+
+[light5]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21637
+SubtileX = [142, 0]
+SubtileY = [380, 0]
+SubtileZ = [2, 64]
+
+[light6]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20417
+SubtileX = [52, 128]
+SubtileY = [359, 128]
+SubtileZ = [2, 64]
+
+[light7]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20418
+SubtileX = [55, 128]
+SubtileY = [359, 128]
+SubtileZ = [2, 64]
+
+[light8]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20419
+SubtileX = [58, 128]
+SubtileY = [359, 128]
+SubtileZ = [2, 64]
+
+[light9]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 20424
+SubtileX = [73, 147]
+SubtileY = [359, 242]
+SubtileZ = [2, 0]
+
+[light10]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 20425
+SubtileX = [76, 147]
+SubtileY = [359, 242]
+SubtileZ = [2, 0]
+
+[light11]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 20426
+SubtileX = [79, 147]
+SubtileY = [359, 242]
+SubtileZ = [2, 0]
+
+[light12]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19905
+SubtileX = [48, 128]
+SubtileY = [352, 64]
+SubtileZ = [2, 64]
+
+[light13]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20075
+SubtileX = [48, 128]
+SubtileY = [355, 64]
+SubtileZ = [2, 64]
+
+[light14]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19735
+SubtileX = [48, 128]
+SubtileY = [349, 64]
+SubtileZ = [2, 64]
+
+[light15]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 20688
+SubtileX = [355, 193]
+SubtileY = [366, 169]
+SubtileZ = [2, 192]
+
+[light16]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 20689
+SubtileX = [358, 193]
+SubtileY = [366, 169]
+SubtileZ = [2, 192]
+
+[light17]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 20690
+SubtileX = [361, 193]
+SubtileY = [366, 169]
+SubtileZ = [2, 192]
+
+[light18]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21708
+SubtileX = [355, 0]
+SubtileY = [380, 0]
+SubtileZ = [2, 64]
+
+[light19]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21709
+SubtileX = [358, 0]
+SubtileY = [380, 0]
+SubtileZ = [2, 64]
+
+[light20]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21710
+SubtileX = [361, 0]
+SubtileY = [380, 0]
+SubtileZ = [2, 64]
+
+[light21]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20525
+SubtileX = [376, 128]
+SubtileY = [359, 128]
+SubtileZ = [2, 64]
+
+[light22]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20526
+SubtileX = [379, 128]
+SubtileY = [359, 128]
+SubtileZ = [2, 64]
+
+[light23]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20527
+SubtileX = [382, 128]
+SubtileY = [359, 128]
+SubtileZ = [2, 64]
+
+[light24]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 20695
+SubtileX = [376, 128]
+SubtileY = [366, 128]
+SubtileZ = [2, 0]
+
+[light25]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 20696
+SubtileX = [379, 128]
+SubtileY = [366, 128]
+SubtileZ = [2, 0]
+
+[light26]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 20697
+SubtileX = [382, 128]
+SubtileY = [366, 128]
+SubtileZ = [2, 0]
+
+[light27]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 21715
+SubtileX = [376, 147]
+SubtileY = [380, 242]
+SubtileZ = [2, 0]
+
+[light28]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 21716
+SubtileX = [379, 147]
+SubtileY = [380, 242]
+SubtileZ = [2, 0]
+
+[light29]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 21717
+SubtileX = [382, 147]
+SubtileY = [380, 242]
+SubtileZ = [2, 0]
+
+[light30]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20302
+SubtileX = [217, 0]
+SubtileY = [356, 0]
+SubtileZ = [2, 64]
+
+[light31]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20303
+SubtileX = [220, 0]
+SubtileY = [356, 0]
+SubtileZ = [2, 64]
+
+[light32]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20304
+SubtileX = [223, 0]
+SubtileY = [356, 0]
+SubtileZ = [2, 64]
+
+[light33]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20305
+SubtileX = [226, 0]
+SubtileY = [356, 0]
+SubtileZ = [2, 64]
+
+[light34]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20301
+SubtileX = [214, 0]
+SubtileY = [356, 0]
+SubtileZ = [2, 64]
+
+[light35]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20646
+SubtileX = [231, 128]
+SubtileY = [364, 64]
+SubtileZ = [2, 64]
+
+[light36]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20308
+SubtileX = [235, 64]
+SubtileY = [360, 64]
+SubtileZ = [2, 64]
+
+[light37]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20309
+SubtileX = [238, 64]
+SubtileY = [360, 64]
+SubtileZ = [2, 64]
+
+[light38]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20310
+SubtileX = [241, 64]
+SubtileY = [360, 64]
+SubtileZ = [2, 64]
+
+[light39]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20311
+SubtileX = [244, 64]
+SubtileY = [360, 64]
+SubtileZ = [2, 64]
+
+[light40]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20312
+SubtileX = [247, 64]
+SubtileY = [360, 64]
+SubtileZ = [2, 64]
+
+[light41]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21498
+SubtileX = [235, 128]
+SubtileY = [377, 128]
+SubtileZ = [2, 64]
+
+[light42]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 21502
+SubtileX = [247, 128]
+SubtileY = [377, 128]
+SubtileZ = [2, 64]
+
+[light43]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 20654
+SubtileX = [251, 64]
+SubtileY = [364, 0]
+SubtileZ = [2, 64]
+
+[light44]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 19281
+SubtileX = [214, 193]
+SubtileY = [342, 169]
+SubtileZ = [2, 192]
+
+[light45]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 19285
+SubtileX = [226, 193]
+SubtileY = [342, 169]
+SubtileZ = [2, 192]
+
+[light46]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 19406
+SubtileX = [79, 128]
+SubtileY = [345, 128]
+SubtileZ = [2, 0]
+
+[light47]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 19405
+SubtileX = [76, 128]
+SubtileY = [345, 128]
+SubtileZ = [2, 0]
+
+[light48]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 19404
+SubtileX = [73, 128]
+SubtileY = [345, 128]
+SubtileZ = [2, 0]
+
+[light49]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19399
+SubtileX = [58, 64]
+SubtileY = [345, 64]
+SubtileZ = [2, 64]
+
+[light50]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19398
+SubtileX = [55, 64]
+SubtileY = [345, 64]
+SubtileZ = [2, 64]
+
+[light51]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19397
+SubtileX = [52, 64]
+SubtileY = [345, 64]
+SubtileZ = [2, 64]
+
+[light52]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19505
+SubtileX = [376, 64]
+SubtileY = [345, 64]
+SubtileZ = [2, 64]
+
+[light53]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19506
+SubtileX = [379, 64]
+SubtileY = [345, 64]
+SubtileZ = [2, 64]
+
+[light54]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 19507
+SubtileX = [382, 64]
+SubtileY = [345, 64]
+SubtileZ = [2, 64]
+
+[light55]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4296
+SubtileX = [139, 64]
+SubtileY = [78, 64]
+SubtileZ = [2, 64]
+
+[light56]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4297
+SubtileX = [142, 64]
+SubtileY = [78, 64]
+SubtileZ = [2, 64]
+
+[light57]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4298
+SubtileX = [145, 64]
+SubtileY = [78, 64]
+SubtileZ = [2, 64]
+
+[light58]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4521
+SubtileX = [306, 128]
+SubtileY = [79, 64]
+SubtileZ = [2, 64]
+
+[light59]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5201
+SubtileX = [306, 128]
+SubtileY = [91, 64]
+SubtileZ = [2, 64]
+
+[light60]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 2779
+SubtileX = [180, 202]
+SubtileY = [49, 66]
+SubtileZ = [2, 0]
+
+[light61]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 2278
+SubtileX = [203, 64]
+SubtileY = [40, 128]
+SubtileZ = [2, 0]
+
+[light62]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 2958
+SubtileX = [203, 64]
+SubtileY = [52, 128]
+SubtileZ = [2, 0]
+
+[light63]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 2949
+SubtileX = [180, 202]
+SubtileY = [52, 66]
+SubtileZ = [2, 0]
+
+[light64]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5316
+SubtileX = [139, 128]
+SubtileY = [92, 128]
+SubtileZ = [2, 64]
+
+[light65]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5317
+SubtileX = [142, 128]
+SubtileY = [92, 128]
+SubtileZ = [2, 64]
+
+[light66]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5318
+SubtileX = [145, 128]
+SubtileY = [92, 128]
+SubtileZ = [2, 64]
+
+[light67]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4974
+SubtileX = [135, 128]
+SubtileY = [88, 64]
+SubtileZ = [2, 64]
+
+[light68]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4804
+SubtileX = [135, 128]
+SubtileY = [85, 64]
+SubtileZ = [2, 64]
+
+[light69]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4634
+SubtileX = [135, 128]
+SubtileY = [82, 64]
+SubtileZ = [2, 64]
+
+[light70]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 2269
+SubtileX = [180, 202]
+SubtileY = [40, 66]
+SubtileZ = [2, 0]
+
+[light71]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 2439
+SubtileX = [180, 202]
+SubtileY = [43, 66]
+SubtileZ = [2, 0]
+
+[light72]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 1935
+SubtileX = [196, 128]
+SubtileY = [36, 128]
+SubtileZ = [2, 0]
+
+[light73]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 1936
+SubtileX = [199, 128]
+SubtileY = [36, 128]
+SubtileZ = [2, 0]
+
+[light74]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 1934
+SubtileX = [193, 128]
+SubtileY = [36, 128]
+SubtileZ = [2, 0]
+
+[light75]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 1933
+SubtileX = [190, 128]
+SubtileY = [36, 128]
+SubtileZ = [2, 0]
+
+[light76]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 1932
+SubtileX = [187, 128]
+SubtileY = [36, 128]
+SubtileZ = [2, 0]
+
+[light77]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 1931
+SubtileX = [184, 128]
+SubtileY = [36, 128]
+SubtileZ = [2, 0]
+
+[light78]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 2609
+SubtileX = [180, 202]
+SubtileY = [46, 66]
+SubtileZ = [2, 0]
+
+[light79]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4019
+SubtileX = [328, 64]
+SubtileY = [72, 64]
+SubtileZ = [2, 64]
+
+[light80]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4018
+SubtileX = [325, 64]
+SubtileY = [72, 64]
+SubtileZ = [2, 64]
+
+[light81]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4017
+SubtileX = [322, 64]
+SubtileY = [72, 64]
+SubtileZ = [2, 64]
+
+[light82]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4016
+SubtileX = [319, 64]
+SubtileY = [72, 64]
+SubtileZ = [2, 64]
+
+[light83]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4015
+SubtileX = [316, 64]
+SubtileY = [72, 64]
+SubtileZ = [2, 64]
+
+[light84]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4014
+SubtileX = [313, 64]
+SubtileY = [72, 64]
+SubtileZ = [2, 64]
+
+[light85]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4013
+SubtileX = [310, 64]
+SubtileY = [72, 64]
+SubtileZ = [2, 64]
+
+[light86]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4351
+SubtileX = [306, 128]
+SubtileY = [76, 64]
+SubtileZ = [2, 64]
+
+[light87]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4361
+SubtileX = [332, 64]
+SubtileY = [76, 0]
+SubtileZ = [2, 64]
+
+[light88]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4531
+SubtileX = [332, 64]
+SubtileY = [79, 0]
+SubtileZ = [2, 64]
+
+[light89]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4701
+SubtileX = [332, 64]
+SubtileY = [82, 0]
+SubtileZ = [2, 64]
+
+[light90]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 4871
+SubtileX = [332, 64]
+SubtileY = [85, 0]
+SubtileZ = [2, 64]
+
+[light91]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5041
+SubtileX = [332, 64]
+SubtileY = [88, 0]
+SubtileZ = [2, 64]
+
+[light92]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5211
+SubtileX = [332, 64]
+SubtileY = [91, 0]
+SubtileZ = [2, 64]
+
+[light93]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5549
+SubtileX = [328, 128]
+SubtileY = [95, 128]
+SubtileZ = [2, 64]
+
+[light94]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5548
+SubtileX = [325, 128]
+SubtileY = [95, 128]
+SubtileZ = [2, 64]
+
+[light95]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5547
+SubtileX = [322, 128]
+SubtileY = [95, 128]
+SubtileZ = [2, 64]
+
+[light96]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5546
+SubtileX = [319, 128]
+SubtileY = [95, 128]
+SubtileZ = [2, 64]
+
+[light97]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5545
+SubtileX = [316, 128]
+SubtileY = [95, 128]
+SubtileZ = [2, 64]
+
+[light98]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5544
+SubtileX = [313, 128]
+SubtileY = [95, 128]
+SubtileZ = [2, 64]
+
+[light99]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5543
+SubtileX = [310, 128]
+SubtileY = [95, 128]
+SubtileZ = [2, 64]
+
+[light100]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 3291
+SubtileX = [184, 147]
+SubtileY = [56, 242]
+SubtileZ = [2, 0]
+
+[light101]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 3292
+SubtileX = [187, 147]
+SubtileY = [56, 242]
+SubtileZ = [2, 0]
+
+[light102]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 3293
+SubtileX = [190, 147]
+SubtileY = [56, 242]
+SubtileZ = [2, 0]
+
+[light103]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 3294
+SubtileX = [193, 147]
+SubtileY = [56, 242]
+SubtileZ = [2, 0]
+
+[light104]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 3295
+SubtileX = [196, 147]
+SubtileY = [56, 242]
+SubtileZ = [2, 0]
+
+[light105]
+LightIntensity = 26
+LightRange = [16, 0]
+ParentTile = 3296
+SubtileX = [199, 147]
+SubtileY = [56, 242]
+SubtileZ = [2, 0]

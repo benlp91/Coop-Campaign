@@ -1,0 +1,2083 @@
+[common]
+ThingsCount = 186
+
+[thing0]
+ThingType = "Door"
+Subtype = 4
+Ownership = 4
+Index = 21
+DoorOrientation = 1
+DoorLocked = 1
+SubtileX = [46, 128]
+SubtileY = [148, 128]
+SubtileZ = [5, 0]
+
+[thing1]
+ThingType = "Door"
+Subtype = 4
+Ownership = 4
+Index = 24
+DoorOrientation = 1
+DoorLocked = 0
+SubtileX = [91, 128]
+SubtileY = [148, 128]
+SubtileZ = [5, 0]
+
+[thing2]
+ThingType = "Door"
+Subtype = 4
+Ownership = 4
+Index = 25
+DoorOrientation = 1
+DoorLocked = 0
+SubtileX = [73, 128]
+SubtileY = [148, 128]
+SubtileZ = [5, 0]
+
+[thing3]
+ThingType = "Door"
+Subtype = 3
+Ownership = 4
+Index = 26
+DoorOrientation = 1
+DoorLocked = 0
+SubtileX = [133, 128]
+SubtileY = [145, 128]
+SubtileZ = [5, 0]
+
+[thing4]
+ThingType = "Door"
+Subtype = 3
+Ownership = 4
+Index = 27
+DoorOrientation = 1
+DoorLocked = 0
+SubtileX = [133, 128]
+SubtileY = [151, 128]
+SubtileZ = [5, 0]
+
+[thing5]
+ThingType = "Door"
+Subtype = 3
+Ownership = 4
+Index = 28
+DoorOrientation = 1
+DoorLocked = 0
+SubtileX = [133, 128]
+SubtileY = [157, 128]
+SubtileZ = [5, 0]
+
+[thing6]
+ThingType = "Door"
+Subtype = 1
+Ownership = 4
+Index = 54
+DoorOrientation = 1
+DoorLocked = 0
+SubtileX = [115, 128]
+SubtileY = [148, 128]
+SubtileZ = [5, 0]
+
+[thing7]
+ThingType = "Door"
+Subtype = 1
+Ownership = 4
+Index = 23
+DoorOrientation = 1
+DoorLocked = 1
+SubtileX = [22, 128]
+SubtileY = [103, 128]
+SubtileZ = [5, 0]
+
+[thing8]
+ThingType = "Door"
+Subtype = 1
+Ownership = 4
+Index = 22
+DoorOrientation = 1
+DoorLocked = 1
+SubtileX = [151, 128]
+SubtileY = [22, 128]
+SubtileZ = [5, 0]
+
+[thing9]
+ThingType = "Object"
+Subtype = 111
+Ownership = 0
+ParentTile = 852
+CustomBox = -1
+Orientation = 0
+SubtileX = [157, 128]
+SubtileY = [25, 128]
+SubtileZ = [2, 0]
+
+[thing10]
+ThingType = "Object"
+Subtype = 111
+Ownership = 0
+ParentTile = 854
+CustomBox = -1
+Orientation = 0
+SubtileX = [163, 128]
+SubtileY = [25, 128]
+SubtileZ = [2, 0]
+
+[thing11]
+ThingType = "Object"
+Subtype = 5
+Ownership = 0
+ParentTile = 953
+CustomBox = -1
+Orientation = 0
+SubtileX = [160, 128]
+SubtileY = [28, 128]
+SubtileZ = [3, 0]
+
+[thing12]
+ThingType = "Object"
+Subtype = 111
+Ownership = 0
+ParentTile = 1052
+CustomBox = -1
+Orientation = 0
+SubtileX = [157, 128]
+SubtileY = [31, 128]
+SubtileZ = [2, 0]
+
+[thing13]
+ThingType = "Object"
+Subtype = 111
+Ownership = 0
+ParentTile = 1054
+CustomBox = -1
+Orientation = 0
+SubtileX = [163, 128]
+SubtileY = [31, 128]
+SubtileZ = [2, 0]
+
+[thing14]
+ThingType = "Object"
+Subtype = 120
+Ownership = 1
+ParentTile = 3109
+CustomBox = -1
+Orientation = 0
+SubtileX = [28, 128]
+SubtileY = [94, 128]
+SubtileZ = [2, 0]
+
+[thing15]
+ThingType = "Object"
+Subtype = 120
+Ownership = 1
+ParentTile = 3111
+CustomBox = -1
+Orientation = 0
+SubtileX = [34, 128]
+SubtileY = [94, 128]
+SubtileZ = [2, 0]
+
+[thing16]
+ThingType = "Object"
+Subtype = 5
+Ownership = 1
+ParentTile = 3210
+CustomBox = -1
+Orientation = 0
+SubtileX = [31, 128]
+SubtileY = [97, 128]
+SubtileZ = [3, 0]
+
+[thing17]
+ThingType = "Object"
+Subtype = 120
+Ownership = 1
+ParentTile = 3309
+CustomBox = -1
+Orientation = 0
+SubtileX = [28, 128]
+SubtileY = [100, 128]
+SubtileZ = [2, 0]
+
+[thing18]
+ThingType = "Object"
+Subtype = 120
+Ownership = 1
+ParentTile = 3311
+CustomBox = -1
+Orientation = 0
+SubtileX = [34, 128]
+SubtileY = [100, 128]
+SubtileZ = [2, 0]
+
+[thing19]
+ThingType = "Object"
+Subtype = 121
+Ownership = 2
+ParentTile = 4089
+CustomBox = -1
+Orientation = 0
+SubtileX = [268, 128]
+SubtileY = [121, 128]
+SubtileZ = [2, 0]
+
+[thing20]
+ThingType = "Object"
+Subtype = 121
+Ownership = 2
+ParentTile = 4091
+CustomBox = -1
+Orientation = 0
+SubtileX = [274, 128]
+SubtileY = [121, 128]
+SubtileZ = [2, 0]
+
+[thing21]
+ThingType = "Object"
+Subtype = 5
+Ownership = 2
+ParentTile = 4190
+CustomBox = -1
+Orientation = 0
+SubtileX = [271, 128]
+SubtileY = [124, 128]
+SubtileZ = [3, 0]
+
+[thing22]
+ThingType = "Object"
+Subtype = 121
+Ownership = 2
+ParentTile = 4289
+CustomBox = -1
+Orientation = 0
+SubtileX = [268, 128]
+SubtileY = [127, 128]
+SubtileZ = [2, 0]
+
+[thing23]
+ThingType = "Object"
+Subtype = 121
+Ownership = 2
+ParentTile = 4291
+CustomBox = -1
+Orientation = 0
+SubtileX = [274, 128]
+SubtileY = [127, 128]
+SubtileZ = [2, 0]
+
+[thing24]
+ThingType = "Object"
+Subtype = 122
+Ownership = 3
+ParentTile = 8120
+CustomBox = -1
+Orientation = 0
+SubtileX = [61, 128]
+SubtileY = [244, 128]
+SubtileZ = [2, 0]
+
+[thing25]
+ThingType = "Object"
+Subtype = 122
+Ownership = 3
+ParentTile = 8122
+CustomBox = -1
+Orientation = 0
+SubtileX = [67, 128]
+SubtileY = [244, 128]
+SubtileZ = [2, 0]
+
+[thing26]
+ThingType = "Object"
+Subtype = 5
+Ownership = 3
+ParentTile = 8221
+CustomBox = -1
+Orientation = 0
+SubtileX = [64, 128]
+SubtileY = [247, 128]
+SubtileZ = [3, 0]
+
+[thing27]
+ThingType = "Object"
+Subtype = 122
+Ownership = 3
+ParentTile = 8320
+CustomBox = -1
+Orientation = 0
+SubtileX = [61, 128]
+SubtileY = [250, 128]
+SubtileZ = [2, 0]
+
+[thing28]
+ThingType = "Object"
+Subtype = 122
+Ownership = 3
+ParentTile = 8322
+CustomBox = -1
+Orientation = 0
+SubtileX = [67, 128]
+SubtileY = [250, 128]
+SubtileZ = [2, 0]
+
+[thing29]
+ThingType = "Object"
+Subtype = 2
+Ownership = 2
+ParentTile = 4087
+CustomBox = -1
+Orientation = 0
+SubtileX = [264, 64]
+SubtileY = [121, 128]
+SubtileZ = [2, 224]
+
+[thing30]
+ThingType = "Object"
+Subtype = 2
+Ownership = 3
+ParentTile = 7920
+CustomBox = -1
+Orientation = 0
+SubtileX = [61, 128]
+SubtileY = [240, 64]
+SubtileZ = [2, 224]
+
+[thing31]
+ThingType = "Object"
+Subtype = 2
+Ownership = 0
+ParentTile = 1056
+CustomBox = -1
+Orientation = 0
+SubtileX = [167, 192]
+SubtileY = [31, 128]
+SubtileZ = [2, 224]
+
+[thing32]
+ThingType = "Object"
+Subtype = 2
+Ownership = 1
+ParentTile = 2910
+CustomBox = -1
+Orientation = 0
+SubtileX = [31, 128]
+SubtileY = [90, 64]
+SubtileZ = [2, 224]
+
+[thing33]
+ThingType = "Object"
+Subtype = 2
+Ownership = 2
+ParentTile = 4490
+CustomBox = -1
+Orientation = 0
+SubtileX = [271, 128]
+SubtileY = [131, 192]
+SubtileZ = [2, 224]
+
+[thing34]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4625
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [141, 64]
+SubtileZ = [2, 224]
+
+[thing35]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4835
+CustomBox = -1
+Orientation = 0
+SubtileX = [106, 128]
+SubtileY = [147, 64]
+SubtileZ = [2, 224]
+
+[thing36]
+ThingType = "Object"
+Subtype = 2
+Ownership = 0
+ParentTile = 655
+CustomBox = -1
+Orientation = 0
+SubtileX = [166, 128]
+SubtileY = [21, 64]
+SubtileZ = [2, 224]
+
+[thing37]
+ThingType = "Object"
+Subtype = 2
+Ownership = 1
+ParentTile = 3007
+CustomBox = -1
+Orientation = 0
+SubtileX = [24, 64]
+SubtileY = [91, 128]
+SubtileZ = [2, 224]
+
+[thing38]
+ThingType = "Object"
+Subtype = 5
+Ownership = 4
+ParentTile = 4912
+CustomBox = -1
+Orientation = 0
+SubtileX = [37, 128]
+SubtileY = [148, 128]
+SubtileZ = [3, 0]
+
+[thing39]
+ThingType = "Object"
+Subtype = 5
+Ownership = 6
+ParentTile = 8771
+CustomBox = -1
+Orientation = 0
+SubtileX = [214, 128]
+SubtileY = [262, 128]
+SubtileZ = [3, 0]
+
+[thing40]
+ThingType = "Object"
+Subtype = 165
+Ownership = 6
+ParentTile = 8672
+CustomBox = -1
+Orientation = 0
+SubtileX = [217, 128]
+SubtileY = [259, 128]
+SubtileZ = [2, 0]
+
+[thing41]
+ThingType = "Object"
+Subtype = 165
+Ownership = 6
+ParentTile = 8872
+CustomBox = -1
+Orientation = 0
+SubtileX = [217, 128]
+SubtileY = [265, 128]
+SubtileZ = [2, 0]
+
+[thing42]
+ThingType = "Object"
+Subtype = 165
+Ownership = 6
+ParentTile = 8870
+CustomBox = -1
+Orientation = 0
+SubtileX = [211, 128]
+SubtileY = [265, 128]
+SubtileZ = [2, 0]
+
+[thing43]
+ThingType = "Object"
+Subtype = 165
+Ownership = 6
+ParentTile = 8670
+CustomBox = -1
+Orientation = 0
+SubtileX = [211, 128]
+SubtileY = [259, 128]
+SubtileZ = [2, 0]
+
+[thing44]
+ThingType = "Object"
+Subtype = 2
+Ownership = 6
+ParentTile = 9070
+CustomBox = -1
+Orientation = 0
+SubtileX = [211, 128]
+SubtileY = [269, 192]
+SubtileZ = [2, 224]
+
+[thing45]
+ThingType = "Object"
+Subtype = 2
+Ownership = 6
+ParentTile = 8568
+CustomBox = -1
+Orientation = 0
+SubtileX = [207, 64]
+SubtileY = [256, 128]
+SubtileZ = [2, 224]
+
+[thing46]
+ThingType = "Object"
+Subtype = 44
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [46, 128]
+SubtileY = [148, 128]
+SubtileZ = [4, 0]
+
+[thing47]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 5030
+CustomBox = -1
+Orientation = 0
+SubtileX = [89, 192]
+SubtileY = [151, 128]
+SubtileZ = [2, 224]
+
+[thing48]
+ThingType = "Object"
+Subtype = 49
+Ownership = 4
+ParentTile = 65535
+HerogateNumber = 1
+CustomBox = -1
+Orientation = 0
+SubtileX = [124, 128]
+SubtileY = [151, 128]
+SubtileZ = [1, 0]
+
+[thing49]
+ThingType = "Object"
+Subtype = 162
+Ownership = 4
+ParentTile = 4811
+CustomBox = -1
+Orientation = 0
+SubtileX = [34, 128]
+SubtileY = [145, 128]
+SubtileZ = [2, 0]
+
+[thing50]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 5009
+CustomBox = -1
+Orientation = 0
+SubtileX = [30, 64]
+SubtileY = [151, 128]
+SubtileZ = [2, 224]
+
+[thing51]
+ThingType = "Object"
+Subtype = 162
+Ownership = 4
+ParentTile = 5011
+CustomBox = -1
+Orientation = 0
+SubtileX = [34, 128]
+SubtileY = [151, 128]
+SubtileZ = [2, 0]
+
+[thing52]
+ThingType = "Object"
+Subtype = 162
+Ownership = 4
+ParentTile = 5013
+CustomBox = -1
+Orientation = 0
+SubtileX = [40, 128]
+SubtileY = [151, 128]
+SubtileZ = [2, 0]
+
+[thing53]
+ThingType = "Object"
+Subtype = 162
+Ownership = 4
+ParentTile = 4813
+CustomBox = -1
+Orientation = 0
+SubtileX = [40, 128]
+SubtileY = [145, 128]
+SubtileZ = [2, 0]
+
+[thing54]
+ThingType = "Object"
+Subtype = 2
+Ownership = 3
+ParentTile = 8024
+CustomBox = -1
+Orientation = 0
+SubtileX = [71, 192]
+SubtileY = [241, 128]
+SubtileZ = [2, 224]
+
+[thing55]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8029
+CustomBox = -1
+Orientation = 0
+SubtileX = [88, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing56]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8025
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing57]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8027
+CustomBox = -1
+Orientation = 0
+SubtileX = [82, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing58]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8026
+CustomBox = -1
+Orientation = 0
+SubtileX = [79, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing59]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8028
+CustomBox = -1
+Orientation = 0
+SubtileX = [85, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing60]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8126
+CustomBox = -1
+Orientation = 0
+SubtileX = [79, 128]
+SubtileY = [244, 128]
+SubtileZ = [1, 0]
+
+[thing61]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8425
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [253, 128]
+SubtileZ = [1, 0]
+
+[thing62]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8326
+CustomBox = -1
+Orientation = 0
+SubtileX = [79, 128]
+SubtileY = [250, 128]
+SubtileZ = [1, 0]
+
+[thing63]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8226
+CustomBox = -1
+Orientation = 0
+SubtileX = [79, 128]
+SubtileY = [247, 128]
+SubtileZ = [1, 0]
+
+[thing64]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8426
+CustomBox = -1
+Orientation = 0
+SubtileX = [79, 128]
+SubtileY = [253, 128]
+SubtileZ = [1, 0]
+
+[thing65]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8428
+CustomBox = -1
+Orientation = 0
+SubtileX = [85, 128]
+SubtileY = [253, 128]
+SubtileZ = [1, 0]
+
+[thing66]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8429
+CustomBox = -1
+Orientation = 0
+SubtileX = [88, 128]
+SubtileY = [253, 128]
+SubtileZ = [1, 0]
+
+[thing67]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8427
+CustomBox = -1
+Orientation = 0
+SubtileX = [82, 128]
+SubtileY = [253, 128]
+SubtileZ = [1, 0]
+
+[thing68]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8228
+CustomBox = -1
+Orientation = 0
+SubtileX = [85, 128]
+SubtileY = [247, 128]
+SubtileZ = [1, 0]
+
+[thing69]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8229
+CustomBox = -1
+Orientation = 0
+SubtileX = [88, 128]
+SubtileY = [247, 128]
+SubtileZ = [1, 0]
+
+[thing70]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8227
+CustomBox = -1
+Orientation = 0
+SubtileX = [82, 128]
+SubtileY = [247, 128]
+SubtileZ = [1, 0]
+
+[thing71]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8328
+CustomBox = -1
+Orientation = 0
+SubtileX = [85, 128]
+SubtileY = [250, 128]
+SubtileZ = [1, 0]
+
+[thing72]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8128
+CustomBox = -1
+Orientation = 0
+SubtileX = [85, 128]
+SubtileY = [244, 128]
+SubtileZ = [1, 0]
+
+[thing73]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8329
+CustomBox = -1
+Orientation = 0
+SubtileX = [88, 128]
+SubtileY = [250, 128]
+SubtileZ = [1, 0]
+
+[thing74]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8127
+CustomBox = -1
+Orientation = 0
+SubtileX = [82, 128]
+SubtileY = [244, 128]
+SubtileZ = [1, 0]
+
+[thing75]
+ThingType = "Object"
+Subtype = 125
+Ownership = 3
+ParentTile = 8327
+CustomBox = -1
+Orientation = 0
+SubtileX = [82, 128]
+SubtileY = [250, 128]
+SubtileZ = [1, 0]
+
+[thing76]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8129
+CustomBox = -1
+Orientation = 0
+SubtileX = [88, 128]
+SubtileY = [244, 128]
+SubtileZ = [1, 0]
+
+[thing77]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8225
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [247, 128]
+SubtileZ = [1, 0]
+
+[thing78]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8325
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [250, 128]
+SubtileZ = [1, 0]
+
+[thing79]
+ThingType = "Object"
+Subtype = 32
+Ownership = 3
+ParentTile = 8125
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [244, 128]
+SubtileZ = [1, 0]
+
+[thing80]
+ThingType = "Object"
+Subtype = 91
+Ownership = 5
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [292, 128]
+SubtileY = [43, 128]
+SubtileZ = [1, 0]
+
+[thing81]
+ThingType = "Object"
+Subtype = 171
+Ownership = 5
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [292, 128]
+SubtileY = [46, 128]
+SubtileZ = [1, 0]
+
+[thing82]
+ThingType = "Object"
+Subtype = 91
+Ownership = 5
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [289, 128]
+SubtileY = [55, 128]
+SubtileZ = [1, 0]
+
+[thing83]
+ThingType = "Object"
+Subtype = 171
+Ownership = 5
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [289, 128]
+SubtileY = [34, 128]
+SubtileZ = [1, 0]
+
+[thing84]
+ThingType = "Object"
+Subtype = 170
+Ownership = 5
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [112, 128]
+SubtileY = [10, 128]
+SubtileZ = [1, 0]
+
+[thing85]
+ThingType = "Object"
+Subtype = 8
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [118, 128]
+SubtileY = [142, 128]
+SubtileZ = [1, 0]
+
+[thing86]
+ThingType = "Object"
+Subtype = 8
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [130, 128]
+SubtileY = [142, 128]
+SubtileZ = [1, 0]
+
+[thing87]
+ThingType = "Object"
+Subtype = 8
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [88, 128]
+SubtileY = [142, 128]
+SubtileZ = [1, 0]
+
+[thing88]
+ThingType = "Object"
+Subtype = 8
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [142, 128]
+SubtileZ = [1, 0]
+
+[thing89]
+ThingType = "Object"
+Subtype = 8
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [76, 128]
+SubtileY = [154, 128]
+SubtileZ = [1, 0]
+
+[thing90]
+ThingType = "Object"
+Subtype = 8
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [88, 128]
+SubtileY = [154, 128]
+SubtileZ = [1, 0]
+
+[thing91]
+ThingType = "Object"
+Subtype = 28
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [41, 128]
+SubtileY = [144, 128]
+SubtileZ = [1, 0]
+
+[thing92]
+ThingType = "Object"
+Subtype = 28
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [41, 128]
+SubtileY = [152, 128]
+SubtileZ = [1, 0]
+
+[thing93]
+ThingType = "Object"
+Subtype = 28
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [33, 128]
+SubtileY = [152, 128]
+SubtileZ = [1, 0]
+
+[thing94]
+ThingType = "Object"
+Subtype = 28
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [33, 128]
+SubtileY = [144, 128]
+SubtileZ = [1, 0]
+
+[thing95]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4818
+CustomBox = -1
+Orientation = 0
+SubtileX = [54, 128]
+SubtileY = [143, 192]
+SubtileZ = [2, 224]
+
+[thing96]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4611
+CustomBox = -1
+Orientation = 0
+SubtileX = [34, 128]
+SubtileY = [137, 192]
+SubtileZ = [2, 224]
+
+[thing97]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4627
+CustomBox = -1
+Orientation = 0
+SubtileX = [83, 128]
+SubtileY = [137, 192]
+SubtileZ = [2, 224]
+
+[thing98]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4835
+CustomBox = -1
+Orientation = 0
+SubtileX = [105, 128]
+SubtileY = [143, 192]
+SubtileZ = [2, 224]
+
+[thing99]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4642
+CustomBox = -1
+Orientation = 0
+SubtileX = [127, 128]
+SubtileY = [137, 192]
+SubtileZ = [2, 224]
+
+[thing100]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4944
+CustomBox = -1
+Orientation = 0
+SubtileX = [135, 64]
+SubtileY = [148, 128]
+SubtileZ = [2, 224]
+
+[thing101]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 5344
+CustomBox = -1
+Orientation = 0
+SubtileX = [135, 64]
+SubtileY = [160, 128]
+SubtileZ = [2, 224]
+
+[thing102]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [144, 128]
+SubtileY = [126, 128]
+SubtileZ = [2, 224]
+
+[thing103]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 3541
+CustomBox = -1
+Orientation = 0
+SubtileX = [124, 128]
+SubtileY = [104, 192]
+SubtileZ = [2, 224]
+
+[thing104]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 1345
+CustomBox = -1
+Orientation = 0
+SubtileX = [135, 192]
+SubtileY = [39, 128]
+SubtileZ = [2, 224]
+
+[thing105]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 943
+CustomBox = -1
+Orientation = 0
+SubtileX = [132, 64]
+SubtileY = [27, 128]
+SubtileZ = [2, 224]
+
+[thing106]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 448
+CustomBox = -1
+Orientation = 0
+SubtileX = [146, 128]
+SubtileY = [15, 64]
+SubtileZ = [2, 224]
+
+[thing107]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4316
+CustomBox = -1
+Orientation = 0
+SubtileX = [49, 128]
+SubtileY = [132, 64]
+SubtileZ = [2, 224]
+
+[thing108]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4331
+CustomBox = -1
+Orientation = 0
+SubtileX = [93, 128]
+SubtileY = [132, 64]
+SubtileZ = [2, 224]
+
+[thing109]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4343
+CustomBox = -1
+Orientation = 0
+SubtileX = [130, 128]
+SubtileY = [132, 64]
+SubtileZ = [2, 224]
+
+[thing110]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 3909
+CustomBox = -1
+Orientation = 0
+SubtileX = [26, 192]
+SubtileY = [118, 128]
+SubtileZ = [2, 224]
+
+[thing111]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 3604
+CustomBox = -1
+Orientation = 0
+SubtileX = [15, 64]
+SubtileY = [110, 128]
+SubtileZ = [2, 224]
+
+[thing112]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4406
+CustomBox = -1
+Orientation = 0
+SubtileX = [21, 64]
+SubtileY = [132, 128]
+SubtileZ = [2, 224]
+
+[thing113]
+ThingType = "Object"
+Subtype = 44
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [22, 128]
+SubtileY = [103, 128]
+SubtileZ = [4, 0]
+
+[thing114]
+ThingType = "Object"
+Subtype = 44
+Ownership = 4
+ParentTile = 65535
+CustomBox = -1
+Orientation = 0
+SubtileX = [151, 128]
+SubtileY = [22, 128]
+SubtileZ = [4, 0]
+
+[thing115]
+ThingType = "Object"
+Subtype = 49
+Ownership = 4
+ParentTile = 65535
+HerogateNumber = 2
+CustomBox = -1
+Orientation = 0
+SubtileX = [82, 128]
+SubtileY = [151, 128]
+SubtileZ = [1, 0]
+
+[thing116]
+ThingType = "Object"
+Subtype = 49
+Ownership = 4
+ParentTile = 65535
+HerogateNumber = 3
+CustomBox = -1
+Orientation = 0
+SubtileX = [82, 128]
+SubtileY = [145, 128]
+SubtileZ = [1, 0]
+
+[thing117]
+ThingType = "Object"
+Subtype = 49
+Ownership = 4
+ParentTile = 65535
+HerogateNumber = 4
+CustomBox = -1
+Orientation = 0
+SubtileX = [31, 128]
+SubtileY = [148, 128]
+SubtileZ = [1, 0]
+
+[thing118]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 5020
+CustomBox = -1
+Orientation = 0
+SubtileX = [61, 128]
+SubtileY = [149, 192]
+SubtileZ = [2, 224]
+
+[thing119]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4648
+CustomBox = -1
+Orientation = 0
+SubtileX = [143, 192]
+SubtileY = [139, 128]
+SubtileZ = [2, 224]
+
+[thing120]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4651
+CustomBox = -1
+Orientation = 0
+SubtileX = [156, 64]
+SubtileY = [139, 128]
+SubtileZ = [2, 224]
+
+[thing121]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 4952
+CustomBox = -1
+Orientation = 0
+SubtileX = [159, 64]
+SubtileY = [149, 128]
+SubtileZ = [2, 224]
+
+[thing122]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 5147
+CustomBox = -1
+Orientation = 0
+SubtileX = [140, 192]
+SubtileY = [153, 128]
+SubtileZ = [2, 224]
+
+[thing123]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 5449
+CustomBox = -1
+Orientation = 0
+SubtileX = [146, 192]
+SubtileY = [163, 128]
+SubtileZ = [2, 224]
+
+[thing124]
+ThingType = "Object"
+Subtype = 2
+Ownership = 4
+ParentTile = 5351
+CustomBox = -1
+Orientation = 0
+SubtileX = [156, 64]
+SubtileY = [160, 128]
+SubtileZ = [2, 224]
+
+[thing125]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 0
+Index = 1
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [154, 128]
+SubtileY = [22, 128]
+SubtileZ = [1, 0]
+
+[thing126]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 0
+Index = 2
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [154, 128]
+SubtileY = [34, 128]
+SubtileZ = [1, 0]
+
+[thing127]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 0
+Index = 3
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [166, 128]
+SubtileY = [22, 128]
+SubtileZ = [1, 0]
+
+[thing128]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 0
+Index = 4
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [166, 128]
+SubtileY = [34, 128]
+SubtileZ = [1, 0]
+
+[thing129]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 1
+Index = 5
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [25, 128]
+SubtileY = [91, 128]
+SubtileZ = [1, 0]
+
+[thing130]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 1
+Index = 6
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [25, 128]
+SubtileY = [103, 128]
+SubtileZ = [1, 0]
+
+[thing131]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 1
+Index = 7
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [37, 128]
+SubtileY = [91, 128]
+SubtileZ = [1, 0]
+
+[thing132]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 1
+Index = 8
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [37, 128]
+SubtileY = [103, 128]
+SubtileZ = [1, 0]
+
+[thing133]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 2
+Index = 9
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [265, 128]
+SubtileY = [118, 128]
+SubtileZ = [1, 0]
+
+[thing134]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 2
+Index = 10
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [265, 128]
+SubtileY = [130, 128]
+SubtileZ = [1, 0]
+
+[thing135]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 2
+Index = 11
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [277, 128]
+SubtileY = [118, 128]
+SubtileZ = [1, 0]
+
+[thing136]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 2
+Index = 12
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [277, 128]
+SubtileY = [130, 128]
+SubtileZ = [1, 0]
+
+[thing137]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 3
+Index = 13
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [58, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing138]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 3
+Index = 14
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [58, 128]
+SubtileY = [253, 128]
+SubtileZ = [1, 0]
+
+[thing139]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 3
+Index = 15
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [70, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing140]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 3
+Index = 16
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [70, 128]
+SubtileY = [253, 128]
+SubtileZ = [1, 0]
+
+[thing141]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 6
+Index = 17
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [208, 128]
+SubtileY = [256, 128]
+SubtileZ = [1, 0]
+
+[thing142]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 6
+Index = 19
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [220, 128]
+SubtileY = [256, 128]
+SubtileZ = [1, 0]
+
+[thing143]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 6
+Index = 20
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [220, 128]
+SubtileY = [268, 128]
+SubtileZ = [1, 0]
+
+[thing144]
+ThingType = "Creature"
+Subtype = 23
+Ownership = 6
+Index = 18
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [208, 128]
+SubtileY = [268, 128]
+SubtileZ = [1, 0]
+
+[thing145]
+ThingType = "Creature"
+Subtype = 20
+Ownership = 3
+Index = 29
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [77, 128]
+SubtileY = [241, 128]
+SubtileZ = [1, 0]
+
+[thing146]
+ThingType = "Creature"
+Subtype = 20
+Ownership = 3
+Index = 30
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [87, 128]
+SubtileY = [245, 128]
+SubtileZ = [1, 0]
+
+[thing147]
+ThingType = "Creature"
+Subtype = 20
+Ownership = 3
+Index = 31
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [80, 128]
+SubtileY = [251, 128]
+SubtileZ = [1, 0]
+
+[thing148]
+ThingType = "Creature"
+Subtype = 13
+Ownership = 4
+Index = 32
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [292, 128]
+SubtileY = [40, 128]
+SubtileZ = [2, 0]
+
+[thing149]
+ThingType = "Creature"
+Subtype = 13
+Ownership = 4
+Index = 33
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [292, 128]
+SubtileY = [49, 128]
+SubtileZ = [2, 0]
+
+[thing150]
+ThingType = "Creature"
+Subtype = 11
+Ownership = 4
+Index = 36
+CreatureLevel = 3
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [280, 128]
+SubtileY = [44, 128]
+SubtileZ = [0, 0]
+
+[thing151]
+ThingType = "Creature"
+Subtype = 3
+Ownership = 4
+Index = 41
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [286, 128]
+SubtileY = [40, 128]
+SubtileZ = [2, 0]
+
+[thing152]
+ThingType = "Creature"
+Subtype = 3
+Ownership = 4
+Index = 42
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [286, 128]
+SubtileY = [49, 128]
+SubtileZ = [2, 0]
+
+[thing153]
+ThingType = "Creature"
+Subtype = 13
+Ownership = 4
+Index = 46
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [43, 128]
+SubtileY = [141, 128]
+SubtileZ = [2, 0]
+
+[thing154]
+ThingType = "Creature"
+Subtype = 13
+Ownership = 4
+Index = 47
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [43, 128]
+SubtileY = [154, 128]
+SubtileZ = [2, 0]
+
+[thing155]
+ThingType = "Creature"
+Subtype = 13
+Ownership = 4
+Index = 48
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [30, 128]
+SubtileY = [154, 128]
+SubtileZ = [2, 0]
+
+[thing156]
+ThingType = "Creature"
+Subtype = 13
+Ownership = 4
+Index = 49
+CreatureLevel = 10
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [31, 128]
+SubtileY = [142, 128]
+SubtileZ = [2, 0]
+
+[thing157]
+ThingType = "Creature"
+Subtype = 11
+Ownership = 4
+Index = 37
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [143, 128]
+SubtileY = [135, 128]
+SubtileZ = [0, 0]
+
+[thing158]
+ThingType = "Creature"
+Subtype = 11
+Ownership = 4
+Index = 38
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [24, 128]
+SubtileY = [124, 128]
+SubtileZ = [0, 0]
+
+[thing159]
+ThingType = "Creature"
+Subtype = 11
+Ownership = 4
+Index = 39
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [80, 128]
+SubtileY = [135, 128]
+SubtileZ = [0, 0]
+
+[thing160]
+ThingType = "Creature"
+Subtype = 11
+Ownership = 4
+Index = 40
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [122, 128]
+SubtileY = [95, 128]
+SubtileZ = [0, 0]
+
+[thing161]
+ThingType = "Creature"
+Subtype = 11
+Ownership = 4
+Index = 55
+CreatureLevel = 1
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [141, 128]
+SubtileY = [24, 128]
+SubtileZ = [0, 0]
+
+[thing162]
+ThingType = "Creature"
+Subtype = 11
+Ownership = 4
+Index = 34
+CreatureLevel = 3
+CreatureGold = 0
+CreatureInitialHealth = 100
+SubtileX = [276, 128]
+SubtileY = [54, 128]
+SubtileZ = [0, 0]
+
+[thing163]
+ThingType = "EffectGen"
+Subtype = 4
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 958
+Orientation = 0
+SubtileX = [175, 128]
+SubtileY = [28, 128]
+SubtileZ = [0, 0]
+
+[thing164]
+ThingType = "EffectGen"
+Subtype = 4
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 2710
+Orientation = 0
+SubtileX = [31, 128]
+SubtileY = [82, 128]
+SubtileZ = [0, 0]
+
+[thing165]
+ThingType = "EffectGen"
+Subtype = 4
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 4690
+Orientation = 0
+SubtileX = [271, 128]
+SubtileY = [139, 128]
+SubtileZ = [0, 0]
+
+[thing166]
+ThingType = "EffectGen"
+Subtype = 4
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 8766
+Orientation = 0
+SubtileX = [199, 128]
+SubtileY = [262, 128]
+SubtileZ = [0, 0]
+
+[thing167]
+ThingType = "EffectGen"
+Subtype = 4
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 8216
+Orientation = 0
+SubtileX = [49, 128]
+SubtileY = [247, 128]
+SubtileZ = [0, 0]
+
+[thing168]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 946
+Orientation = 0
+SubtileX = [139, 128]
+SubtileY = [27, 128]
+SubtileZ = [0, 0]
+
+[thing169]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 1938
+Orientation = 0
+SubtileX = [115, 128]
+SubtileY = [57, 128]
+SubtileZ = [0, 0]
+
+[thing170]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 2539
+Orientation = 0
+SubtileX = [119, 128]
+SubtileY = [76, 128]
+SubtileZ = [0, 0]
+
+[thing171]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 5156
+Orientation = 0
+SubtileX = [170, 128]
+SubtileY = [155, 128]
+SubtileZ = [0, 0]
+
+[thing172]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 4856
+Orientation = 0
+SubtileX = [169, 128]
+SubtileY = [146, 128]
+SubtileZ = [0, 0]
+
+[thing173]
+ThingType = "EffectGen"
+Subtype = 1
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 1892
+Orientation = 0
+SubtileX = [280, 128]
+SubtileY = [47, 128]
+SubtileZ = [0, 0]
+
+[thing174]
+ThingType = "EffectGen"
+Subtype = 1
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 2191
+Orientation = 0
+SubtileX = [268, 128]
+SubtileY = [65, 128]
+SubtileZ = [0, 0]
+
+[thing175]
+ThingType = "EffectGen"
+Subtype = 1
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 2876
+Orientation = 0
+SubtileX = [230, 128]
+SubtileY = [85, 128]
+SubtileZ = [0, 0]
+
+[thing176]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 2035
+Orientation = 0
+SubtileX = [107, 128]
+SubtileY = [62, 128]
+SubtileZ = [0, 0]
+
+[thing177]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 1638
+Orientation = 0
+SubtileX = [115, 128]
+SubtileY = [49, 128]
+SubtileZ = [0, 0]
+
+[thing178]
+ThingType = "EffectGen"
+Subtype = 2
+Ownership = 5
+EffectRange = [5, 0]
+ParentTile = 4946
+Orientation = 0
+SubtileX = [140, 128]
+SubtileY = [149, 128]
+SubtileZ = [0, 0]
+
+[thing179]
+ThingType = "Trap"
+Subtype = 5
+Ownership = 4
+Index = 43
+Orientation = 0
+SubtileX = [130, 128]
+SubtileY = [145, 128]
+SubtileZ = [1, 0]
+
+[thing180]
+ThingType = "Trap"
+Subtype = 5
+Ownership = 4
+Index = 44
+Orientation = 0
+SubtileX = [130, 128]
+SubtileY = [151, 128]
+SubtileZ = [1, 0]
+
+[thing181]
+ThingType = "Trap"
+Subtype = 5
+Ownership = 4
+Index = 45
+Orientation = 0
+SubtileX = [130, 128]
+SubtileY = [157, 128]
+SubtileZ = [1, 0]
+
+[thing182]
+ThingType = "Trap"
+Subtype = 4
+Ownership = 4
+Index = 50
+Orientation = 0
+SubtileX = [127, 128]
+SubtileY = [145, 128]
+SubtileZ = [1, 0]
+
+[thing183]
+ThingType = "Trap"
+Subtype = 4
+Ownership = 4
+Index = 51
+Orientation = 0
+SubtileX = [127, 128]
+SubtileY = [151, 128]
+SubtileZ = [1, 0]
+
+[thing184]
+ThingType = "Trap"
+Subtype = 4
+Ownership = 4
+Index = 52
+Orientation = 0
+SubtileX = [127, 128]
+SubtileY = [157, 128]
+SubtileZ = [1, 0]
+
+[thing185]
+ThingType = "Trap"
+Subtype = 1
+Ownership = 4
+Index = 53
+Orientation = 0
+SubtileX = [112, 128]
+SubtileY = [148, 128]
+SubtileZ = [1, 0]

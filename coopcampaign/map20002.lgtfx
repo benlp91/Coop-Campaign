@@ -1,0 +1,10 @@
+[common]
+LightsCount = 1
+
+[light0]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 1148
+SubtileX = [87, 192]
+SubtileY = [43, 0]
+SubtileZ = [2, 64]

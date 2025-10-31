@@ -1,0 +1,66 @@
+[common]
+LightsCount = 8
+
+[light0]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 5172
+SubtileX = [67, 193]
+SubtileY = [312, 169]
+SubtileZ = [2, 192]
+
+[light1]
+LightIntensity = 32
+LightRange = [16, 0]
+ParentTile = 5173
+SubtileX = [70, 193]
+SubtileY = [312, 169]
+SubtileZ = [2, 192]
+
+[light2]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5202
+SubtileX = [7, 64]
+SubtileY = [315, 64]
+SubtileZ = [2, 64]
+
+[light3]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5203
+SubtileX = [10, 64]
+SubtileY = [315, 64]
+SubtileZ = [2, 64]
+
+[light4]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5204
+SubtileX = [13, 64]
+SubtileY = [315, 64]
+SubtileZ = [2, 64]
+
+[light5]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5205
+SubtileX = [16, 64]
+SubtileY = [315, 64]
+SubtileZ = [2, 64]
+
+[light6]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5206
+SubtileX = [19, 64]
+SubtileY = [315, 64]
+SubtileZ = [2, 64]
+
+[light7]
+LightIntensity = 38
+LightRange = [9, 0]
+ParentTile = 5207
+SubtileX = [22, 64]
+SubtileY = [315, 64]
+SubtileZ = [2, 64]

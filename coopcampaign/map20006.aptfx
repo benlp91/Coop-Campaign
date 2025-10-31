@@ -1,0 +1,8 @@
+[common]
+ActionPointsCount = 1
+
+[actionpoint0]
+PointNumber = 1
+PointRange = [20, 0]
+SubtileX = [343, 128]
+SubtileY = [199, 128]
